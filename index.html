@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Measurements and responsiveness</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>CSS Measurements and Responsiveness</h1>
+        <p>
+          This page shows common CSS Units, responsive values, and image
+          examples. Resize the browser to compare results.
+        </p>
+      </div>
+    </header>
+
+    <!-- Hero example -->
+    <div class="hero">
+      <button class="cta">New</button>
+      <button class="cta">Click me!</button>
+    </div>
+
+    <main class="container">
+      <h2>Pixels</h2>
+      <p>A pixel is a fixed/static value.</p>
+
+      <div class="example">
+        <div class="box px-box">200px</div>
+      </div>
+
+      <h2>Responsive Values</h2>
+      <p>These respond to screen size, parent size or help layouts to adapt.</p>
+
+      <h3>Percent %</h3>
+      <p>A percent is based on the parent size.</p>
+      <div class="example">
+        <div class="box percent-box">50%</div>
+      </div>
+
+      <h3>em</h3>
+      <p>em is based on the parent font size.</p>
+      <p>Note: em can grow quickly when nested.</p>
+
+      <div class="example row">
+        <div class="em-box small-text">
+          <p>32px text</p>
+          <p>padding: 1em</p>
+        </div>
+      </div>
+
+      <h3>rem</h3>
+      <p>rem is based on the root font size. Our root is our html element</p>
+
+      <div class="example">
+        <div class="box rem-box">3rem</div>
+      </div>
+
+      <h3>ch</h3>
+      <p>ch lets us set a specific number of characters.</p>
+
+      <div class="example">
+        <div class="box character-box">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rerum
+          architecto qui inventore repellendus praesentium? Libero, neque?
+          Consequatur, esse! Harum, tempora.
+        </div>
+      </div>
+
+      <h3>vw (viewport width)</h3>
+      <p>vw is based on the browser width.</p>
+
+      <div class="example">
+        <div class="box vw-box">50vw</div>
+      </div>
+
+      <h3>vh (viewport height)</h3>
+      <p>vh is based on the browser height.</p>
+
+      <div class="example">
+        <div class="box vh-box">30vh</div>
+      </div>
+
+      <h3>max-width</h3>
+      <p>Stops an element getting too large.</p>
+      <div class="example">
+        <div class="box max-box">max-width: 500px</div>
+      </div>
+
+      <h3>min-width</h3>
+      <p>Stops an element getting too small.</p>
+      <div class="example">
+        <div class="box min-box">min-width: 250px</div>
+      </div>
+
+      <h3>min-height / max-height</h3>
+      <p>These control vertical size limits.</p>
+
+      <div class="example row">
+        <div class="box min-h">min-height</div>
+        <div class="box max-h">max-height</div>
+      </div>
+
+      <!-- Images -->
+
+      <h2>Responsive design and images</h2>
+      <p>
+        Images can stay fixed, scale with the page or be cropped in different
+        ways.
+      </p>
+
+      <h3>Static image</h3>
+      <p>
+        This image has a fixed width. It does not change with the size of the
+        screen.
+      </p>
+
+      <p>
+        Common uses: small icons, logos, or images that should stay one size.
+      </p>
+
+      <div class="example">
+        <img
+          src="https://picsum.photos/600/400?random=1"
+          alt="Example static image"
+          class="static-image"
+        />
+      </div>
+
+      <h3>Responsive image</h3>
+      <p>
+        This image uses width:100% and max-width. It shrinks with the page but
+        does not grow too large.
+      </p>
+      <p>Common uses: content images inside cards, articles and layouts.</p>
+
+      <div class="example">
+        <img
+          src="https://picsum.photos/900/500?random=2"
+          alt="example responsive image"
+          class="responsive-image"
+        />
+      </div>
+
+      <h3>Object-fit</h3>
+      <p>object-fit controls how an image fills its container.</p>
+      <p>
+        Common uses: keeping card images the same size even when original photos
+        are different shapes.
+      </p>
+
+      <div class="example row">
+        <div class="fit-card">
+          <img
+            src="https://picsum.photos/500/300?random=3"
+            alt="Object fit cover example"
+            class="fit-image cover-image"
+          />
+          <p>object-fit: cover;</p>
+        </div>
+
+        <div class="fit-card">
+          <img
+            src="https://picsum.photos/500/300?random=3"
+            alt="Object fit contain example"
+            class="fit-image contain-image"
+          />
+          <p>object-fit: contain;</p>
+        </div>
+      </div>
+
+      <h3>Parallax-style background image</h3>
+      <p>
+        This section uses a background image with fixed attachment, so the
+        content scrolls over the image.
+      </p>
+
+      <p>
+        Common use: hero sections and visual break sections on landing pages.
+      </p>
+
+      <div class="parallax-box">
+        <p>Parallax-style image</p>
+      </div>
+
+      <h3>Summary</h3>
+      <div class="summary">
+        <p>px = fixed</p>
+        <p>% = parent</p>
+        <p>em = parent font size</p>
+        <p>rem = root font size</p>
+        <p>vw / vh = viewport size</p>
+        <p>svw / svh = safer viewport units on mobile</p>
+        <p>min / max = size limits</p>
+        <p>width: 100% = responsive image</p>
+        <p>object-fit = control image cropping</p>
+      </div>
+    </main>
+  </body>
+</html>
